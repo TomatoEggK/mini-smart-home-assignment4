@@ -1,0 +1,6 @@
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\bin\Debug\MiniSmartHomeLib.dll
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\bin\Debug\MiniSmartHomeLib.pdb
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\obj\Debug\MiniSmartHomeLib.csproj.AssemblyReference.cache
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\obj\Debug\MiniSmartHomeLib.csproj.CoreCompileInputs.cache
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\obj\Debug\MiniSmartHomeLib.dll
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeLib\obj\Debug\MiniSmartHomeLib.pdb

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4FA3D3F-ADCA-4BC6-9B38-3E002410D504}|MiniSmartHomeConsole\\MiniSmartHomeConsole.csproj|d:\\github_documents\\mini-smart-home-assignment4\\minismarthome\\minismarthomeconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4FA3D3F-ADCA-4BC6-9B38-3E002410D504}|MiniSmartHomeConsole\\MiniSmartHomeConsole.csproj|solutionrelative:minismarthomeconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|d:\\github_documents\\mini-smart-home-assignment4\\minismarthome\\minismarthomelib\\devicegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|solutionrelative:minismarthomelib\\devicegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|d:\\github_documents\\mini-smart-home-assignment4\\minismarthome\\minismarthomelib\\smartlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|solutionrelative:minismarthomelib\\smartlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|d:\\github_documents\\mini-smart-home-assignment4\\minismarthome\\minismarthomelib\\smartdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|solutionrelative:minismarthomelib\\smartdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|d:\\github_documents\\mini-smart-home-assignment4\\minismarthome\\minismarthomelib\\powermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B7520A4-54A4-4E0B-9ACC-CD1843B9C334}|MiniSmartHomeLib\\MiniSmartHomeLib.csproj|solutionrelative:minismarthomelib\\powermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeConsole\\Program.cs",
+              "RelativeDocumentMoniker": "MiniSmartHomeConsole\\Program.cs",
+              "ToolTip": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeConsole\\Program.cs",
+              "RelativeToolTip": "MiniSmartHomeConsole\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:35:24.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeviceGroup.cs",
+              "DocumentMoniker": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\DeviceGroup.cs",
+              "RelativeDocumentMoniker": "MiniSmartHomeLib\\DeviceGroup.cs",
+              "ToolTip": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\DeviceGroup.cs",
+              "RelativeToolTip": "MiniSmartHomeLib\\DeviceGroup.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:28:42.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmartLight.cs",
+              "DocumentMoniker": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\SmartLight.cs",
+              "RelativeDocumentMoniker": "MiniSmartHomeLib\\SmartLight.cs",
+              "ToolTip": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\SmartLight.cs",
+              "RelativeToolTip": "MiniSmartHomeLib\\SmartLight.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwB4AAADEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:14:07.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SmartDevice.cs",
+              "DocumentMoniker": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\SmartDevice.cs",
+              "RelativeDocumentMoniker": "MiniSmartHomeLib\\SmartDevice.cs",
+              "ToolTip": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\SmartDevice.cs",
+              "RelativeToolTip": "MiniSmartHomeLib\\SmartDevice.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:08:41.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PowerModule.cs",
+              "DocumentMoniker": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\PowerModule.cs",
+              "RelativeDocumentMoniker": "MiniSmartHomeLib\\PowerModule.cs",
+              "ToolTip": "D:\\github_documents\\mini-smart-home-assignment4\\MiniSmartHome\\MiniSmartHomeLib\\PowerModule.cs",
+              "RelativeToolTip": "MiniSmartHomeLib\\PowerModule.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:05:50.985Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

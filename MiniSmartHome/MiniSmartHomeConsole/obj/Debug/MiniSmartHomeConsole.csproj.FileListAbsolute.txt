@@ -1,0 +1,10 @@
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\bin\Debug\MiniSmartHomeConsole.exe.config
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\bin\Debug\MiniSmartHomeConsole.exe
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\bin\Debug\MiniSmartHomeConsole.pdb
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\bin\Debug\MiniSmartHomeLib.dll
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\bin\Debug\MiniSmartHomeLib.pdb
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\obj\Debug\MiniSmartHomeConsole.csproj.AssemblyReference.cache
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\obj\Debug\MiniSmartHomeConsole.csproj.CoreCompileInputs.cache
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\obj\Debug\MiniSmar.CFC94438.Up2Date
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\obj\Debug\MiniSmartHomeConsole.exe
+D:\github_documents\mini-smart-home-assignment4\MiniSmartHome\MiniSmartHomeConsole\obj\Debug\MiniSmartHomeConsole.pdb
